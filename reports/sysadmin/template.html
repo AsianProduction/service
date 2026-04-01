@@ -1,0 +1,40 @@
+<div class="header">
+    <h1>📊 Отчёт по задачам системных администраторов</h1>
+    <p>Анализ выполнения задач по исполнителям</p>
+</div>
+
+<div class="controls">
+    <div class="date-inputs">
+        <input type="date" id="dateFrom" value="<?php echo date('Y-m-01'); ?>">
+        <input type="date" id="dateTo" value="<?php echo date('Y-m-d'); ?>">
+        <button class="btn-primary" id="loadData">Загрузить данные</button>
+    </div>
+</div>
+
+<div class="loading" id="loading" style="display: none;">
+    <div class="spinner-border text-primary spinner" role="status">
+        <span class="visually-hidden">Загрузка...</span>
+    </div>
+    <p>Загрузка данных...</p>
+</div>
+
+<div id="mainScreen">
+    <div class="combined-stats-container" id="combinedStatsContainer"></div>
+    <div id="results"></div>
+</div>
+
+<div id="detailScreen" style="display: none;">
+    <button class="back-btn" onclick="showMainScreen()">← Назад</button>
+    <div id="employeeInfo" style="display: none;">
+        <h2 id="employeeName"></h2>
+        <p>Период: <span id="periodDates"></span></p>
+        <div id="employeeStats"></div>
+        <div id="tasksContent"></div>
+    </div>
+    <div id="detailLoading" class="loading" style="display: none;">
+        <div class="spinner-border text-primary spinner" role="status">
+            <span class="visually-hidden">Загрузка...</span>
+        </div>
+        <p>Загрузка задач...</p>
+    </div>
+</div>

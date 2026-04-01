@@ -1,0 +1,52 @@
+<div class="header">
+    <h1>👨‍💻 Отчёт по задачам разработки</h1>
+    <p>Учёт рабочего времени и выполнение задач</p>
+</div>
+
+<div class="controls">
+    <div class="date-inputs">
+        <input type="date" id="dateFrom" value="<?php echo date('Y-m-01'); ?>">
+        <input type="date" id="dateTo" value="<?php echo date('Y-m-d'); ?>">
+        <button class="btn-primary" id="loadData">Загрузить данные</button>
+        <button class="btn-secondary" id="publishToChannel">Опубликовать релиз</button>
+    </div>
+</div>
+
+<div class="publish-form" id="publishForm" style="display: none;">
+    <h3>Публикация релиза в канал</h3>
+    <div class="date-inputs">
+        <input type="date" id="publishDateFrom">
+        <input type="date" id="publishDateTo" value="<?php echo date('Y-m-d'); ?>">
+        <button class="btn-primary" id="confirmPublish">Опубликовать</button>
+        <button class="btn-secondary" id="cancelPublish">Отмена</button>
+    </div>
+    <div id="publishStatus" class="publish-status"></div>
+</div>
+
+<div class="loading" id="loading" style="display: none;">
+    <div class="spinner-border text-primary spinner" role="status">
+        <span class="visually-hidden">Загрузка...</span>
+    </div>
+    <p>Загрузка данных...</p>
+</div>
+
+<div id="mainScreen">
+    <div class="statistics-container" id="statisticsContainer"></div>
+    <div id="results"></div>
+</div>
+
+<div id="detailScreen" style="display: none;">
+    <button class="back-btn" onclick="showMainScreen()">← Назад</button>
+    <div id="employeeInfo" style="display: none;">
+        <h2 id="employeeName"></h2>
+        <p>Период: <span id="periodDates"></span></p>
+        <div id="employeeStats"></div>
+        <div id="tasksContent"></div>
+    </div>
+    <div id="detailLoading" class="loading" style="display: none;">
+        <div class="spinner-border text-primary spinner" role="status">
+            <span class="visually-hidden">Загрузка...</span>
+        </div>
+        <p>Загрузка задач...</p>
+    </div>
+</div>

@@ -1,0 +1,1116 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+h1, h2, h3, h4 {
+    color: #2c3e50;
+    margin-top: 0;
+}
+
+.btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s;
+}
+
+.btn-primary {
+    background-color: #007bff;
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #0056b3;
+}
+
+.btn-secondary {
+    background-color: #6c757d;
+    color: white;
+}
+
+.btn-secondary:hover {
+    background-color: #545b62;
+}
+
+.btn-warning {
+    background-color: #ffc107;
+    color: #212529;
+}
+
+.btn-warning:hover {
+    background-color: #e0a800;
+}
+
+.btn-cancel {
+    background-color: #dc3545;
+    color: white;
+}
+
+.btn-cancel:hover {
+    background-color: #c82333;
+}
+
+.main-menu {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #eee;
+}
+
+.filters {
+    background: #f8f9fa;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.filter-group {
+    display: inline-block;
+    margin-right: 15px;
+}
+
+.filter-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.filter-group input {
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.loading {
+    text-align: center;
+    padding: 40px;
+    display: none;
+}
+
+.publish-form {
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+.publish-status {
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 4px;
+    display: none;
+}
+
+.salary-tabs {
+    display: flex;
+    border-bottom: 1px solid #ddd;
+    margin-bottom: 20px;
+}
+
+.tab-btn {
+    padding: 10px 20px;
+    background: none;
+    border: none;
+    border-bottom: 3px solid transparent;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.tab-btn.active {
+    border-bottom-color: #007bff;
+    color: #007bff;
+    font-weight: bold;
+}
+
+.tab-content {
+    display: none;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+.employee-settings-card {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+.employee-settings-card h4 {
+    margin-top: 0;
+    color: #333;
+    border-bottom: 2px solid #f0f0f0;
+    padding-bottom: 10px;
+}
+
+.salary-fields-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.form-group textarea {
+    min-height: 80px;
+    resize: vertical;
+}
+
+.add-field-btn {
+    background: #28a745;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.add-field-btn:hover {
+    background: #218838;
+}
+
+.form-actions {
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+    display: flex;
+    gap: 10px;
+}
+
+.salary-results-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+.salary-results-table th,
+.salary-results-table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: left;
+}
+
+.salary-results-table th {
+    background-color: #f8f9fa;
+    font-weight: bold;
+}
+
+.salary-results-table tr:hover {
+    background-color: #f5f5f5;
+}
+
+.total-salary {
+    background: #28a745;
+    color: white;
+    padding: 15px;
+    border-radius: 5px;
+    font-size: 1.2em;
+    margin: 20px 0;
+    text-align: center;
+}
+
+.formulas-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.formula-editor {
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+.formulas-list {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 20px;
+}
+
+.formula-item {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 15px;
+    margin-bottom: 10px;
+}
+
+.formula-item h5 {
+    margin-top: 0;
+    color: #007bff;
+}
+
+.formula-item .formula-expr {
+    font-family: monospace;
+    background: #f8f9fa;
+    padding: 10px;
+    border-radius: 3px;
+    margin: 10px 0;
+}
+
+.simple-postman {
+    background: #f5f5f5;
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+
+.postman-form {
+    display: flex;
+    gap: 10px;
+}
+
+.postman-form input {
+    flex: 1;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.postman-result {
+    display: none;
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 4px;
+}
+
+.status-success {
+    background: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.status-error {
+    background: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+.employee-card {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+.employee-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.employee-name {
+    font-size: 1.2em;
+    font-weight: bold;
+}
+
+.detail-btn {
+    background: #17a2b8;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.chart-container {
+    position: relative;
+    width: 150px;
+    height: 150px;
+    margin: 0 auto 15px;
+}
+
+.chart-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.chart-main-value {
+    font-size: 24px;
+    font-weight: bold;
+    color: #007bff;
+}
+
+.chart-main-label {
+    font-size: 12px;
+    color: #666;
+}
+
+.stats-details {
+    display: flex;
+    justify-content: space-around;
+    margin: 15px 0;
+}
+
+.stat-detail {
+    text-align: center;
+}
+
+.stat-detail-value {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.stat-detail-label {
+    font-size: 12px;
+    color: #666;
+}
+
+.time-logs {
+    font-size: 14px;
+}
+
+.time-log-item {
+    padding: 5px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.task-title-clickable {
+    color: #007bff;
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+.task-title-clickable:hover {
+    color: #0056b3;
+}
+
+.header-bar {
+    margin-bottom: 20px;
+}
+
+.back-btn {
+    background: #6c757d;
+    color: white;
+}
+
+.period-info {
+    color: #666;
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+.tasks-summary {
+    background: #f8f9fa;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+.tasks-summary div {
+    text-align: center;
+}
+
+.tasks-summary strong {
+    font-size: 18px;
+    color: #007bff;
+}
+
+.monthly-chart-section {
+    margin: 30px 0;
+}
+
+.chart-container-large {
+    height: 300px;
+    position: relative;
+}
+
+.tasks-table-container {
+    margin-top: 30px;
+}
+
+.tasks-split-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.tasks-split-table td {
+    vertical-align: top;
+    padding: 15px;
+}
+
+.tasks-column {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 15px;
+    height: 100%;
+}
+
+.tasks-list {
+    max-height: 500px;
+    overflow-y: auto;
+}
+
+.task-item {
+    background: #f8f9fa;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 10px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.task-item:hover {
+    background: #e9ecef;
+}
+
+.task-title {
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.task-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 12px;
+    color: #666;
+    margin-bottom: 5px;
+}
+
+.task-time {
+    color: #28a745;
+    font-weight: bold;
+}
+
+.iteration-badge {
+    background: #dc3545;
+    color: white;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-size: 11px;
+}
+
+.status-badge {
+    background: #ffc107;
+    color: #212529;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-size: 11px;
+}
+
+.status-badge.completed {
+    background: #28a745;
+    color: white;
+}
+
+.task-description {
+    font-size: 13px;
+    color: #666;
+    margin-top: 5px;
+    line-height: 1.4;
+}
+
+.statistics-container {
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.statistics-section {
+    margin-bottom: 20px;
+}
+
+.statistics-section h3 {
+    margin-bottom: 15px;
+    color: #495057;
+}
+
+.statistics-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+}
+
+.statistic-item {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 15px;
+    text-align: center;
+}
+
+.statistic-value {
+    font-size: 24px;
+    font-weight: bold;
+    color: #007bff;
+    margin-bottom: 5px;
+}
+
+.statistic-label {
+    font-size: 14px;
+    color: #666;
+}
+
+.error {
+    background: #f8d7da;
+    color: #721c24;
+    padding: 15px;
+    border-radius: 5px;
+    margin: 20px 0;
+    border: 1px solid #f5c6cb;
+}
+
+.no-tasks {
+    text-align: center;
+    padding: 40px;
+    color: #666;
+    font-style: italic;
+}
+
+.employees-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 10px;
+    }
+    
+    .main-menu {
+        flex-direction: column;
+    }
+    
+    .filters {
+        padding: 10px;
+    }
+    
+    .filter-group {
+        display: block;
+        margin-bottom: 10px;
+        margin-right: 0;
+    }
+    
+    .formulas-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .employees-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .tasks-split-table {
+        display: block;
+    }
+    
+    .tasks-split-table td {
+        display: block;
+        width: 100%;
+        margin-bottom: 20px;
+    }
+}
+.monthly-chart-section {
+    margin: 30px 0;
+    padding: 20px;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.monthly-chart-section h3 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: #2c3e50;
+    border-bottom: 2px solid #f0f0f0;
+    padding-bottom: 10px;
+}
+
+.chart-container-large {
+    width: 100%;
+    height: 300px;
+    position: relative;
+    margin: 20px 0;
+}
+
+
+
+
+
+
+.salary-tabs {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+}
+
+.tab-btn {
+    padding: 10px 20px;
+    border: none;
+    background: #f5f5f5;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: all 0.3s;
+}
+
+.tab-btn:hover {
+    background: #e0e0e0;
+}
+
+.tab-btn.active {
+    background: #007bff;
+    color: white;
+}
+
+.tab-content {
+    display: none;
+}
+
+.tab-content.active {
+    display: block;
+    animation: fadeIn 0.5s;
+}
+
+/* Настройки зарплаты */
+.department-section {
+    margin-bottom: 30px;
+    padding: 20px;
+    background: #f8f9fa;
+    border-radius: 10px;
+    border-left: 4px solid #007bff;
+}
+
+.department-section h4 {
+    margin-top: 0;
+    color: #2c3e50;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #dee2e6;
+}
+
+.employee-settings-card {
+    background: white;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    border: 1px solid #e9ecef;
+}
+
+.employee-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+.employee-department {
+    background: #e3f2fd;
+    color: #1976d2;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.salary-fields-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.salary-fields-grid .form-group {
+    margin-bottom: 15px;
+}
+
+.salary-fields-grid label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 500;
+    color: #495057;
+    font-size: 14px;
+}
+
+.salary-fields-grid input[type="text"],
+.salary-fields-grid input[type="number"] {
+    width: 100%;
+    padding: 8px 12px;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    font-size: 14px;
+    transition: border-color 0.3s;
+}
+
+.salary-fields-grid input[type="text"]:focus,
+.salary-fields-grid input[type="number"]:focus {
+    border-color: #007bff;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(0,123,255,0.25);
+}
+
+.bonus-comment,
+.kpi-comment,
+.penalty-comment {
+    margin-top: 5px;
+    font-size: 12px;
+    padding: 5px;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+    width: 100%;
+}
+
+.add-field-btn {
+    background: #28a745;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.add-field-btn:hover {
+    background: #218838;
+}
+
+.remove-field-btn {
+    background: #dc3545;
+    color: white;
+    border: none;
+    width: 30px;
+    height: 30px;
+    border-radius: 4px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.remove-field-btn:hover {
+    background: #c82333;
+}
+
+/* Форма расчета зарплаты */
+.calculation-controls {
+    display: flex;
+    gap: 20px;
+    align-items: flex-end;
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+}
+
+.working-days-input {
+    max-width: 200px;
+}
+
+.working-days-input input {
+    width: 100%;
+    padding: 8px 12px;
+    font-size: 16px;
+    text-align: center;
+}
+
+.monthly-clear-btn {
+    background: #ffc107;
+    color: #212529;
+}
+
+.monthly-clear-btn:hover {
+    background: #e0a800;
+}
+
+/* Таблицы результатов */
+.salary-tables-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+@media (min-width: 1200px) {
+    .salary-tables-container {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+.salary-table-section {
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+    border: 1px solid #e9ecef;
+}
+
+.table-responsive {
+    overflow-x: auto;
+}
+
+.salary-results-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.salary-results-table th {
+    background: #f8f9fa;
+    padding: 12px 8px;
+    text-align: center;
+    font-weight: 600;
+    border: 1px solid #dee2e6;
+    vertical-align: middle;
+}
+
+.salary-results-table td {
+    padding: 10px 8px;
+    border: 1px solid #dee2e6;
+    vertical-align: top;
+}
+
+.salary-results-table th[rowspan="2"] {
+    padding-top: 20px;
+}
+
+.salary-results-table .total-cell {
+    background: #e7f4e4;
+    font-weight: 600;
+}
+
+.salary-results-table .positive {
+    color: #28a745;
+    background: #f0fff4;
+}
+
+.salary-results-table .negative {
+    color: #dc3545;
+    background: #fff5f5;
+}
+
+.salary-results-table .department-total {
+    background: #e3f2fd;
+    font-weight: 600;
+}
+
+.salary-results-table .comment {
+    color: #6c757d;
+    font-style: italic;
+    display: block;
+    margin-top: 4px;
+    font-size: 12px;
+}
+
+/* Сводные итоги */
+.calculation-summary {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.summary-card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    border-top: 4px solid #007bff;
+}
+
+.summary-card h3 {
+    margin-top: 0;
+    color: #2c3e50;
+    font-size: 18px;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #f0f0f0;
+}
+
+.overall-totals {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 25px;
+    border-radius: 15px;
+    margin-top: 40px;
+}
+
+.overall-totals h3 {
+    color: white;
+    margin-top: 0;
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 22px;
+}
+
+.overall-totals-table {
+    width: 100%;
+    background: rgba(255,255,255,0.9);
+    color: #333;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.overall-totals-table th,
+.overall-totals-table td {
+    padding: 15px 20px;
+    text-align: left;
+}
+
+.overall-totals-table thead {
+    background: rgba(0,123,255,0.9);
+    color: white;
+}
+
+.overall-totals-table tbody tr:nth-child(even) {
+    background: rgba(255,255,255,0.95);
+}
+
+.overall-totals-table .total-row {
+    background: #28a745;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.overall-totals-table .deviation-row {
+    background: #ffc107;
+    color: #212529;
+    font-weight: bold;
+}
+
+/* Кнопки действий */
+.action-buttons {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+}
+
+.btn-print {
+    background: #6c757d;
+    color: white;
+}
+
+.btn-print:hover {
+    background: #5a6268;
+}
+
+/* Формулы */
+.formulas-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.formula-editor {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.formulas-list {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.formula-item {
+    background: #f8f9fa;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border-left: 4px solid #007bff;
+}
+
+.formula-expr {
+    font-family: monospace;
+    background: #e9ecef;
+    padding: 10px;
+    border-radius: 5px;
+    margin: 10px 0;
+    font-size: 14px;
+}
+
+/* Формула отпуска */
+.vacation-formula {
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 20px 0;
+    text-align: center;
+}
+
+.vacation-formula h4 {
+    color: white;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.vacation-formula code {
+    background: rgba(255,255,255,0.2);
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 16px;
+    display: inline-block;
+    margin: 10px 0;
+}
+
+/* Анимации */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}

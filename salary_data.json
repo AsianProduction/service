@@ -1,0 +1,79 @@
+{
+    "165": {
+        "position": "",
+        "fixed_salary": 0,
+        "hourly_rate": 0,
+        "bonus": 0,
+        "kpi": 0,
+        "penalty": 0,
+        "bonus_comment": "",
+        "kpi_comment": "",
+        "penalty_comment": ""
+    },
+    "1311": {
+        "position": "",
+        "fixed_salary": 120000,
+        "hourly_rate": 500,
+        "bonus": 10000,
+        "kpi": 1000,
+        "penalty": 12000,
+        "bonus_comment": "Просто так",
+        "kpi_comment": "",
+        "penalty_comment": "Сняли не за что"
+    },
+    "5084": {
+        "position": "",
+        "fixed_salary": 0,
+        "hourly_rate": 0,
+        "bonus": 0,
+        "kpi": 0,
+        "penalty": 0,
+        "bonus_comment": "",
+        "kpi_comment": "",
+        "penalty_comment": ""
+    },
+    "5168": {
+        "position": "",
+        "fixed_salary": 0,
+        "hourly_rate": 0,
+        "bonus": 0,
+        "kpi": 0,
+        "penalty": 0,
+        "bonus_comment": "",
+        "kpi_comment": "",
+        "penalty_comment": ""
+    },
+    "5631": {
+        "position": "",
+        "fixed_salary": 0,
+        "hourly_rate": 0,
+        "bonus": 0,
+        "kpi": 0,
+        "penalty": 0,
+        "bonus_comment": "",
+        "kpi_comment": "",
+        "penalty_comment": ""
+    },
+    "5805": {
+        "position": "",
+        "fixed_salary": 0,
+        "hourly_rate": 0,
+        "bonus": 0,
+        "kpi": 0,
+        "penalty": 0,
+        "bonus_comment": "",
+        "kpi_comment": "",
+        "penalty_comment": ""
+    },
+    "6348": {
+        "position": "",
+        "fixed_salary": 0,
+        "hourly_rate": 0,
+        "bonus": 0,
+        "kpi": 0,
+        "penalty": 0,
+        "bonus_comment": "",
+        "kpi_comment": "",
+        "penalty_comment": ""
+    }
+}
